@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Browser-Extensions](https://github.com/MarshMeadow/Browser-Extensions)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Browser-Extensions
 
 Privacy, productivity, ad blockers, developer tools, shopping helpers, and accessibility.
